@@ -1,86 +1,74 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=230&section=header&text=Yashraj%20Pokle&fontSize=50&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Backend%20%26%20Software%20Engineering%20%7C%20Class%20of%202028&descAlignY=52&descSize=18"/>
+# Hi there, I'm Yashraj Eknath Pokle 👋
 
-<img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="45"/>
+### Computer Engineering (Honors in Data Science) '28 • AI & Data Systems Builder • Google Student Ambassador
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2600&pause=800&color=2CE8DA&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=100&lines=3rd+Year+Computer+Engineering+Student;KJ+Somaiya+School+of+Engineering;Backend+%7C+Databases+%7C+System+Design;Always+shipping+something+new+%F0%9F%9A%80"/>
-
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yashraj-pokle-00a4112b2)
-[![Email](https://img.shields.io/badge/Email-2CE8DA?style=for-the-badge&logo=gmail&logoColor=0F2027)](mailto:yashrajpokle@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/yashrajpokle/)
-[![Profile Views](https://komarev.com/ghpvc/?username=yashrajpokle&label=Profile%20Views&color=2CE8DA&style=for-the-badge)](https://github.com/yashrajpokle)
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%"/>
-
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/yashrajpokle/)
+[![GitHub](https://shields.io)](https://www.github.com/yashrajpokle)
+[![Instagram](https://shields.io)](https://www.instagram.com/yashuboiii)
+[![Gmail](https://shields.io)](mailto:yashrajpokle@gmail.com)
 
 </div>
 
-<br/>
+---
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2C5364,100:0F2027&height=60&section=header&text=ABOUT%20ME&fontSize=26&fontColor=2CE8DA&fontAlignY=65&animation=fadeIn" width="100%"/>
+### 👨‍💻 About Me
 
-I'm currently focused on backend development — building comfort with Python and Java, working with REST APIs, and getting more deliberate about databases and system design. Alongside that, I'm picking up applied ML basics (NumPy, Pandas) as a side interest.
+- 🎓 **Third-Year B.Tech in Computer Engineering (Honors in Data Science)** at **K. J. Somaiya School of Engineering (KJSSE), Mumbai** *(CGPA: 8.2/10)*
+- 🌐 **Google Student Ambassador (2025- 2026)** — Leading campus sessions on Google Cloud, Gemini AI, and developer workflows
+- 🎨 **Creative Head at Emfinity** — The Mathematics Council, KJSSE
+- 🚀 **Currently Building:** [`enterprise-fde-agent-copilot`](https://github.com) — A production-grade Multi-Agent Hybrid RAG & LLM FinOps telemetry system on Google Cloud
+- 💬 **Ask me about:** Python, SQL, Data Analytics, Backend Engineering, Agentic AI & RAG Pipelines
 
-I haven't shipped a portfolio project yet — that's the current priority, and this profile will get an update once there's something worth showing.
+---
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**🎯 Focus**
-Backend & Software Engineering
-
-**🌱 Currently learning**
-Databases, System Design, applied ML
-
-</td>
-<td width="50%" valign="top">
-
-**🎓 College**
-KJ Somaiya School of Engineering
-
-**📍 Location**
-Mumbai, India
-
-</td>
-</tr>
-</table>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%"/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2C5364,100:0F2027&height=60&section=header&text=TECH%20STACK&fontSize=26&fontColor=2CE8DA&fontAlignY=65&animation=fadeIn" width="100%"/>
+### 🛠️ Tech Stack & Tools
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,react,html,css,django,flask,postgres,mongodb,sqlite,git,github&theme=dark&perline=8"/>
+
+![Python](https://shields.io)
+![SQL](https://shields.io)
+![FastAPI](https://shields.io)
+![Django](https://shields.io)
+![Google Cloud](https://shields.io)
+![Pandas](https://shields.io)
+![NumPy](https://shields.io)
+![SciPy](https://shields.io)
+![MySQL](https://shields.io)
+![Streamlit](https://shields.io)
+![Docker](https://shields.io)
+![Git](https://shields.io)
+
 </div>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%"/>
+---
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2C5364,100:0F2027&height=60&section=header&text=LEADERSHIP%20%26%20COMMUNITY&fontSize=24&fontColor=2CE8DA&fontAlignY=65&animation=fadeIn" width="100%"/>
+### 🚀 Featured Projects
+
+| Project | Description | Tech Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **Enterprise AI Agent Copilot** *(In Active Build)* | Multi-Agent ReAct support copilot featuring Hybrid BM25 + Vector RAG, FastAPI backend, and real-time LLM latency & cost-per-request (`$`) FinOps telemetry. | `Python`, `FastAPI`, `Gemini API`, `ChromaDB`, `GCP` | [Repository](https://github.com) |
+| **VLab — Virtual Programming Laboratory** | Full-stack web platform organizing computer engineering lab experiments, theory, procedures, simulations, and assessments. | `Python`, `Django`, `SQLite`, `HTML/CSS/JS`, `Vercel` | [Repository](https://github.com) • [Live Demo](https://vercel.app) |
+| **Student Performance Analytics & Preprocessing** | Interactive statistical analytics & preprocessing engine implementing Mean/Median imputation and Z-Score & IQR outlier detection. | `Python`, `Pandas`, `NumPy`, `SciPy`, `Matplotlib` | [Repository](https://www.github.com) |
+| **CampusConnect — Student Management System** | Role-based academic portal with session authentication and full CRUD workflows across Admin, Teacher, and Student dashboards. | `PHP`, `MySQL`, `JavaScript`, `HTML5`, `CSS3` | [Repository](https://www.github.com/CampusConnect) |
+| **Mauli Optical — Client E-Commerce Portal** | Production localized optical retail & eye-care booking portal with catalog filtering, service workflows, and cart checkout. | `WordPress`, `WooCommerce`, `UI/UX Design` | [Live Site](https://yashraj.liveblog365.com) |
+
+---
+
+### 📈 GitHub Activity & Contributions
 
 <div align="center">
-<table>
-  <tr>
-    <td align="center" width="260">
-      <sub>🌐</sub><br/>
-      <b>Google Student Ambassador</b><br/>
-      <sub><i>Ongoing</i></sub>
-    </td>
-    <td align="center" width="260">
-      <sub>🎨</sub><br/>
-      <b>Creative Head, Maths Council</b><br/>
-      <sub><i>KJ Somaiya School of Engineering · Ongoing</i></sub>
-    </td>
-  </tr>
-</table>
+
+![Yashraj's GitHub Stats](https://vercel.app)
+![Top Languages](https://vercel.app)
+
 </div>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%"/>
+---
 
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=130&section=footer"/>
-</div>
+### 📫 Connect With Me
+
+- 💼 **LinkedIn:** [https://linkedin.com](https://linkedin.com)
+- 📸 **Instagram (Build in Public):** [@yashuboiii](https://instagram.com)
+- 📧 **Email:** `yashrajpokle@gmail.com` | `yashraj.pokle@somaiya.edu`
